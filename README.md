@@ -1,5 +1,4 @@
 # SelfHosted-LLM-Stack
-Running LLMs on prem
 
 My personal journey with on-prem LLMs
 ## Step 1: Install ollama
