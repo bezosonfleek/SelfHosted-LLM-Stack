@@ -5,3 +5,4 @@ My personal journey with on-prem LLMs
 ```bash
 curl -fsSL https://ollama.com/install.sh | sh
 ```
+## step 2: install deepseek
