@@ -1,8 +1,10 @@
 # SelfHosted-LLM-Stack
 
-My personal journey with on-prem LLMs
+Journey with on-prem LLMs
+
+Prerequisites: Ubuntu server
+
 ## Step 1: Install Ollama
 ```bash
 curl -fsSL https://ollama.com/install.sh | sh
 ```
-## step 2: install deepseek
