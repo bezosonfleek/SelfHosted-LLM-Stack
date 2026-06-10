@@ -46,12 +46,12 @@ By default, the engine limits communication exclusively to localhost (`127.0.0.1
 
 Verify that the sockets are successfully unbound and listening across the entire local network:
 ```bash
-ubuntu@ubu-ollama:~\$ ss -tulnp | grep 11434
+ss -tulnp | grep 11434
 ```
 
 Verify the external interface API responds cleanly to network requests:
 ```bash
-ubuntu@ubu-ollama:~\$ curl 192.168.2.250:11434
+curl 192.168.2.250:11434
 ```
 
 ---
