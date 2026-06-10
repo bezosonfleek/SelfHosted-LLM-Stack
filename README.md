@@ -21,7 +21,7 @@ Prerequisites: Ubuntu server
 ```bash
 curl -fsSL https://ollama.com/install.sh | sh
 ```
-
+---
 ### Step 2: Network Sockets Decoupling & API Exposure
 By default, the engine limits communication exclusively to localhost (`127.0.0.1:11434`). To allow peer laptops on the local subnet to connect their code editors, a systemd override was created to bind the socket to all network interfaces:
 
