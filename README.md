@@ -13,9 +13,11 @@ curl -fsSL https://ollama.com/install.sh | sh
 │
 ▼ (Port 11434)
 ┌────────────────────────────────────────────────────────
-┐│ Proxmox VE Type-1 Hypervisor Host                     │
+┐
+│ Proxmox VE Type-1 Hypervisor Host                     │
 │└─► Headless Ubuntu Server VM (ID: 676767)              │
-│       ├─► Compute Engine: Intel UHD 630 iGPU + CPU     │
-│       ├─► Orchestration Runtime: Ollama Daemon         │
-│       └─► Foundation Model: Qwen2.5-Coder:7b (4.7 GB)  │
-└────────────────────────────────────────────────────────┘
+│├─► Compute Engine: Intel UHD 630 iGPU + CPU     │
+│├─► Orchestration Runtime: Ollama Daemon         │
+│└─► Foundation Model: Qwen2.5-Coder:7b (4.7 GB)  │
+└────────────────────────────────────────────────────────
+┘
