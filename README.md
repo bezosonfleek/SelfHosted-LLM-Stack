@@ -89,7 +89,7 @@ sudo docker run -d -p 3000:8080 \
 ### 3. Interface Verification
 Once the container layer completes its asset downloads and establishes internal database structures, access the visual workspace via a standard desktop web browser:
 
-👉 URL target: `http://192.168.2.250:3000`
+URL target: `http://<server-ip>:3000`
 
 * **Account Provisioning:** Create a primary administrative account via the sign-up splash screen. All authentication configurations and session logs are saved locally on the on-prem disk volumes.
 * **Model Selection:** Use the drop-down menu layer at the upper-left quadrant to attach the active chat space to the pre-pulled `qwen2.5-coder:0.5b` foundation matrix.
