@@ -51,7 +51,7 @@ ss -tulnp | grep 11434
 
 Verify the external interface API responds cleanly to network requests:
 ```bash
-curl 192.168.2.250:11434
+curl <server-ip>:11434
 ```
 
 ---
