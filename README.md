@@ -10,7 +10,7 @@
          │
          ▼ (Port 11434)
 ┌─────────────────────────────────────────────────┐
-│        Proxmox VE — Type-1 Hypervisor Host     │
+│       Proxmox VE — Type-1 Hypervisor Host       │
 │                                                 │
 │  └─► Headless Ubuntu Server VM (ID: 676767)     │
 │       ├─► Compute: Intel UHD 630 iGPU + CPU     │
