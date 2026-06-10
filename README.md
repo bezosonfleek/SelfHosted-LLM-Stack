@@ -62,3 +62,34 @@ To initialize the 100% private coding workspace directly from the terminal conso
 ```bash
 ollama run qwen2.5-coder:7b
 ```
+
+## Step 3: Deploy Private Web Browser Chatbot (Open WebUI)
+
+To transition from raw terminal communication to a visual, multi-user dashboard resembling ChatGPT/Claude, deploy the Open WebUI container ecosystem.
+
+### 1. Initialize Container Runtime
+Ensure the Docker runtime engine is active and enabled within the virtual machine instance:
+```bash
+sudo apt update && sudo apt install -y docker.io
+sudo systemctl enable --now docker
+```
+
+### 2. Launch Open WebUI Stack
+Execute the following container blueprint to stand up the web interface, mapping it to local network port 3000 and establishing a bridge loopback to the underlying Ollama instance:
+```bash
+sudo docker run -d -p 3000:8080 \
+  --add-host=host.docker.internal:host-gateway \
+  -e OLLAMA_BASE_URL=http://docker.internal \
+  -v open-webui:/app/backend/data \
+  --name open-webui \
+  --restart always \
+  ghcr.io/open-webui/open-webui:main
+```
+
+### 3. Interface Verification
+Once the container layer completes its asset downloads and establishes internal database structures, access the visual workspace via a standard desktop web browser:
+
+👉 URL target: `http://192.168.2.250:3000`
+
+* **Account Provisioning:** Create a primary administrative account via the sign-up splash screen. All authentication configurations and session logs are saved locally on the on-prem disk volumes.
+* **Model Selection:** Use the drop-down menu layer at the upper-left quadrant to attach the active chat space to the pre-pulled `qwen2.5-coder:0.5b` foundation matrix.
