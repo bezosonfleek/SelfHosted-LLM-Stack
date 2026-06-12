@@ -26,7 +26,6 @@
 ```bash
 curl -fsSL https://ollama.com/install.sh | sh
 ```
-
 ---
 
 ## Step 2: Network Socket Decoupling & API Exposure
